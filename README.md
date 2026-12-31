@@ -6,6 +6,7 @@
   <img alt="Platform: browser · offline · kiosk" src="https://img.shields.io/badge/platform-browser%20%C2%B7%20offline%20%C2%B7%20kiosk-blue">
   <img alt="UI: Deutsch" src="https://img.shields.io/badge/UI-Deutsch-informational">
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-green"></a>
+  <a href="https://discord.gg/M7bQbTjmQw"><img alt="Join TechnikWeber on Discord" src="https://img.shields.io/badge/Discord-TechnikWeber-5865F2?logo=discord&amp;logoColor=white"></a>
 </p>
 
 <p>
